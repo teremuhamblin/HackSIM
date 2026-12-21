@@ -8,7 +8,7 @@ gh repo create HackSIM --public --source=. --push
 <div align="center">
 
 # 📡 H A C K S I M 💀
-
+![Security](https://img.shields.io/github/actions/workflow/status/teremuhamblin/HackSIM/security.yml?style=for-the-badge&label=SECURITY&logo=github&logoColor=black&color=FFD600&labelColor=FF8C00)
 ### `> SIM SECURITY AWARENESS PROJECT_`
 
 **Comprendre. Détecter. Se protéger.**
