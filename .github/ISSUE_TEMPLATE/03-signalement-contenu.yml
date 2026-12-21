@@ -1,0 +1,50 @@
+name: "🚩 Signalement de contenu non conforme"
+description: "Contenu trop offensif, source douteuse ou lien suspect (sans donnée sensible)."
+title: "🚩 [REPORT] "
+labels: ["moderation", "ethics"]
+assignees: ["teremuhamblin"]
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## 🚩 HACKSIM · Signalement
+        > 🔒 **Données personnelles, clés ou identifiants exposés ?** N'utilisez pas ce formulaire.
+        > Utilisez le [signalement privé](https://github.com/teremuhamblin/HackSIM/security/advisories/new).
+
+  - type: dropdown
+    id: motif
+    attributes:
+      label: "⚠️ Motif"
+      options:
+        - "💣 Contenu offensif (procédure d'attaque)"
+        - "🔗 Lien malveillant ou usurpé"
+        - "📛 Information trompeuse"
+        - "🧬 Violation du code de conduite"
+    validations:
+      required: true
+
+  - type: input
+    id: emplacement
+    attributes:
+      label: "📍 Emplacement"
+      description: "Fichier, section ou lien concerné."
+      placeholder: "README.md › Les 5 techniques"
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: "📝 Détails"
+      description: "Expliquez le problème sans recopier de contenu sensible."
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: "✅ Confirmation"
+      options:
+        - label: "Ce signalement ne contient aucune donnée personnelle ni identifiant réel."
+          required: true
