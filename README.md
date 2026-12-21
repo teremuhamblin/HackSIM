@@ -5,6 +5,13 @@ git add . && git commit -m "🚀 Initial commit"
 gh repo create HackSIM --public --source=. --push
 -->
 
+<!-- Creation du dépôt :
+mkdir HackSIM && cd HackSIM && git init
+# collez le README ci-dessous dans README.md
+git add . && git commit -m "🚀 Initial commit"
+gh repo create HackSIM --public --source=. --push
+-->
+
 <div align="center">
 
 # 📡 H A C K S I M 💀
@@ -134,12 +141,14 @@ Un seul numéro compromis peut déclencher une **réaction en chaîne** dans tou
 - 🅲 Exploitation SS7
 - 🅳 Attaques SIM Toolkit
 
-👉 Répondez dans les [Discussions](../../discussions) du dépôt.
+👉 Répondez dans les [Discussions](https://github.com/teremuhamblin/HackSIM/discussions) du dépôt.
 
 ---
 
 ## 📁 Structure initiale du dépôt
-* **v1.0.0
+
+**v1.0.0**
+
 ```text
 HackSIM/
 ├── README.md
