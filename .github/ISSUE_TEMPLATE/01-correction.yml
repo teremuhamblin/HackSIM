@@ -1,0 +1,66 @@
+name: "🛠️ Correction de contenu"
+description: "Erreur, lien cassé, information obsolète ou faute dans la documentation."
+title: "🛠️ [FIX] "
+labels: ["fix", "docs"]
+assignees: ["teremuhamblin"]
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## 📡 HACKSIM · Correction
+        Merci d'aider à garder le projet **fiable et défensif**. 💛
+        > ⚠️ Ne publiez ici ni numéro, ni IMSI/ICCID, ni donnée personnelle.
+
+  - type: dropdown
+    id: type
+    attributes:
+      label: "🎯 Type de problème"
+      options:
+        - "✏️ Faute / formulation"
+        - "🔗 Lien cassé"
+        - "📉 Information obsolète ou inexacte"
+        - "🎨 Mise en page / badges / sommaire"
+        - "🌍 Traduction"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: section
+    attributes:
+      label: "📍 Section concernée"
+      options:
+        - "🚨 Introduction"
+        - "🔥 Définition"
+        - "🔴 Les 5 techniques"
+        - "⚠️ Impact potentiel"
+        - "🛡️ Protection"
+        - "🚑 Réaction à incident"
+        - "📁 Autre fichier (docs/, .github/)"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: "📝 Description"
+      description: "Que faut-il corriger, et pourquoi ?"
+      placeholder: "Dans la section Protection, le lien vers… ne fonctionne plus."
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposition
+    attributes:
+      label: "💡 Correction proposée"
+      description: "Texte ou source de référence (ANSSI, opérateur, etc.)."
+
+  - type: checkboxes
+    id: validation
+    attributes:
+      label: "✅ Vérifications"
+      options:
+        - label: "Ma demande est défensive et pédagogique."
+          required: true
+        - label: "Aucune donnée personnelle n'est incluse."
+          required: true
