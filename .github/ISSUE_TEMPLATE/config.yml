@@ -1,0 +1,13 @@
+# ⚙️ HackSIM · Sélecteur d'issues
+blank_issues_enabled: false
+
+contact_links:
+  - name: "🔒 Signaler un contenu dangereux ou des données exposées"
+    url: https://github.com/teremuhamblin/HackSIM/security/advisories/new
+    about: "Signalement privé (voir SECURITY.md). Pas d'issue publique pour les sujets sensibles."
+  - name: "🗳️ Débattre : quelle attaque est la plus menaçante ?"
+    url: https://github.com/teremuhamblin/HackSIM/discussions
+    about: "SIM Swapping, clonage, SS7, SIM Toolkit : la discussion se passe ici."
+  - name: "🚑 Je suis victime d'un SIM swap"
+    url: https://www.cybermalveillance.gouv.fr
+    about: "Contactez d'abord votre opérateur depuis un autre appareil, puis suivez le plan de réaction."
