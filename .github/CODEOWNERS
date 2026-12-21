@@ -1,0 +1,19 @@
+# ╔══════════════════════════════════════╗
+# ║  HACKSIM · CODEOWNERS                ║
+# ╚══════════════════════════════════════╝
+# Le dernier motif correspondant l'emporte.
+
+# 🌐 Par défaut
+*                       @teremuhamblin 
+
+# 📚 Documentation
+/README.md              @teremuhamblin 
+/docs/                  @teremuhamblin 
+
+# 🛡️ Fichiers communautaires et sécurité
+/.github/               @teremuhamblin 
+/.github/SECURITY.md    @teremuhamblin 
+/.github/CODEOWNERS     @teremuhamblin 
+
+# ⚖️ Licence
+/LICENSE                @teremuhamblin 
