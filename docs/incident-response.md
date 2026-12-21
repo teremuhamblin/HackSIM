@@ -80,7 +80,7 @@ flowchart TB
 - 🔄 Passez les comptes critiques à une MFA hors SMS
 - 🏢 Demandez un code de sécurité ou une protection renforcée chez l'opérateur
 - 🔎 Surveillez comptes, e-mails et relevés pendant plusieurs semaines
-- 🎓 Retour d'expérience : [proposez une amélioration de cette page](../../../issues/new/choose)
+- 🎓 Retour d'expérience : [proposez une amélioration de cette page](https://github.com/teremuhamblin/HackSIM/issues/new/choose)
 
 ---
 
