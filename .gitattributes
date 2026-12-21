@@ -1,0 +1,91 @@
+# ╔══════════════════════════════════════════════════╗
+# ║  ⚙️ HACKSIM · .gitattributes                     ║
+# ║  Apprendre. Explorer. Sécuriser.                 ║
+# ╚══════════════════════════════════════════════════╝
+
+# ─────────────────────────────────────────────
+# 🔤 Normalisation par défaut
+# ─────────────────────────────────────────────
+* text=auto eol=lf
+
+# ─────────────────────────────────────────────
+# 📝 Texte et documentation (LF)
+# ─────────────────────────────────────────────
+*.md        text eol=lf diff=markdown
+*.markdown  text eol=lf diff=markdown
+*.txt       text eol=lf
+LICENSE     text eol=lf
+CODEOWNERS  text eol=lf
+
+# ─────────────────────────────────────────────
+# ⚙️ Configuration (LF)
+# ─────────────────────────────────────────────
+*.yml       text eol=lf
+*.yaml      text eol=lf
+*.json      text eol=lf
+*.toml      text eol=lf
+*.ini       text eol=lf
+*.cfg       text eol=lf
+*.xml       text eol=lf
+*.csv       text eol=lf
+.gitignore  text eol=lf
+.gitattributes text eol=lf
+.editorconfig  text eol=lf
+
+# ─────────────────────────────────────────────
+# 💻 Scripts
+# ─────────────────────────────────────────────
+*.sh        text eol=lf
+*.py        text eol=lf diff=python
+*.js        text eol=lf
+*.ts        text eol=lf
+*.css       text eol=lf diff=css
+*.html      text eol=lf diff=html
+*.bat       text eol=crlf
+*.cmd       text eol=crlf
+*.ps1       text eol=crlf
+
+# ─────────────────────────────────────────────
+# 🖼️ Binaires : pas de conversion ni de diff texte
+# ─────────────────────────────────────────────
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.gif   binary
+*.webp  binary
+*.ico   binary
+*.pdf   binary
+*.woff  binary
+*.woff2 binary
+*.ttf   binary
+*.otf   binary
+*.zip   binary
+*.gz    binary
+*.7z    binary
+# SVG : lisible en texte
+*.svg   text eol=lf
+
+# ─────────────────────────────────────────────
+# 📊 Statistiques de langage GitHub (Linguist)
+# ─────────────────────────────────────────────
+# Le dépôt est documentaire : on évite qu'il soit classé « HTML » ou « Shell ».
+docs/**                     linguist-documentation
+*.md                        linguist-documentation
+.github/**                  linguist-vendored=false
+*.html                      linguist-detectable=false
+*.svg                       linguist-generated
+
+# ─────────────────────────────────────────────
+# 📦 Exclusion des archives d'export (git archive)
+# ─────────────────────────────────────────────
+.github/            export-ignore
+.gitattributes      export-ignore
+.gitignore          export-ignore
+CODEOWNERS          export-ignore
+
+# ─────────────────────────────────────────────
+# 🔐 Sécurité : jamais de fusion automatique des fichiers sensibles
+# ─────────────────────────────────────────────
+*.env       -diff -merge
+*.key       -diff -merge
+*.pem       -diff -merge

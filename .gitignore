@@ -1,0 +1,163 @@
+# ╔══════════════════════════════════════════════════╗
+# ║  🧹 HACKSIM · .gitignore                         ║
+# ║  Apprendre. Explorer. Sécuriser.                 ║
+# ╚══════════════════════════════════════════════════╝
+# Règle d'or : aucun secret, aucune donnée personnelle, aucun identifiant réel.
+
+# ─────────────────────────────────────────────
+# 🔐 Secrets et données sensibles
+# ─────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.crt
+*.cer
+id_rsa*
+id_ed25519*
+*.gpg
+*.asc
+secrets/
+credentials*
+.secrets
+.netrc
+.npmrc
+.pypirc
+
+# 📱 Données télécom : ne jamais versionner
+*.imsi
+*.iccid
+*.sim
+*.sqlite
+*.sqlite3
+*.db
+captures/
+dumps/
+pcap/
+*.pcap
+*.pcapng
+*.cap
+
+# ─────────────────────────────────────────────
+# 💻 Système d'exploitation
+# ─────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+*~
+.directory
+.fuse_hidden*
+.nfs*
+
+# ─────────────────────────────────────────────
+# 📝 Éditeurs et IDE
+# ─────────────────────────────────────────────
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.iml
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*.swn
+.history/
+.project
+.classpath
+.settings/
+*.code-workspace
+
+# ─────────────────────────────────────────────
+# 🗂️ Temporaires, logs et sauvegardes
+# ─────────────────────────────────────────────
+*.log
+logs/
+*.tmp
+*.temp
+*.bak
+*.backup
+*.orig
+*.rej
+*.old
+tmp/
+temp/
+.cache/
+
+# ─────────────────────────────────────────────
+# 📦 Dépendances et outils (si ajout d'outillage docs)
+# ─────────────────────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+package-lock.json.bak
+
+# 🐍 Python (scripts éventuels)
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ─────────────────────────────────────────────
+# 🏗️ Génération de documentation
+# ─────────────────────────────────────────────
+_site/
+site/
+public/
+dist/
+build/
+.docusaurus/
+.vuepress/dist/
+.jekyll-cache/
+.sass-cache/
+.mkdocs_cache/
+
+# ─────────────────────────────────────────────
+# 🧪 Tests et couverture
+# ─────────────────────────────────────────────
+coverage/
+.nyc_output/
+htmlcov/
+.coverage
+
+# ─────────────────────────────────────────────
+# 📎 Archives et exports
+# ─────────────────────────────────────────────
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+
+# ─────────────────────────────────────────────
+# ✅ À conserver explicitement
+# ─────────────────────────────────────────────
+!.github/
+!.gitignore
+!.gitattributes
+!LICENSE
+!docs/**/*.png
+!docs/**/*.svg
+!docs/**/*.jpg
