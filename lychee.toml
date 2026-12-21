@@ -1,0 +1,6 @@
+no_progress = true
+max_retries = 2
+accept = [200, 201, 204, 429]
+exclude = [
+  '^file://.*/(discussions|issues/new/choose)$',
+]
