@@ -136,18 +136,24 @@ Un seul numéro compromis peut déclencher une **réaction en chaîne** dans tou
 
 ---
 
-## 📁 Structure du dépôt
-
+## 📁 Structure initiale du dépôt
+* **v1.0.0
 ```text
 HackSIM/
 ├── README.md
+├── .github/
+│   ├── CONTRIBUTING.md
+│   ├── SECURITY.md
 ├── docs/
+│   ├── README.md
 │   ├── attaques.md
 │   ├── protection.md
 │   └── incident-response.md
+├── ROADMAP.md 
+├── CHANGELOG.md 
 ├── LICENSE
-├── CONTRIBUTING.md
-└── SECURITY.md
+├── .gitignore 
+└── .gitattributes 
 ```
 
 ---
