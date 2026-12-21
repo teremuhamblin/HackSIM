@@ -1,10 +1,26 @@
+# ╔══════════════════════════════════════════╗
+# ║  🤖 HACKSIM · DEPENDABOT · ACTIONS ⚡    ║
+# ╚══════════════════════════════════════════╝
 version: 2
+
 updates:
   - package-ecosystem: "github-actions"
-    directory: "/"
+    directory: "/"                 # 📂 Dependabot lit .github/workflows
     schedule:
       interval: "weekly"
       day: "monday"
+      time: "07:00"
+      timezone: "Europe/Paris"
+    open-pull-requests-limit: 5
+    cooldown:
+      default-days: 3              # ⏳ évite les versions publiées il y a moins de 3 jours
+    groups:
+      actions-minor-patch:         # 📦 une seule PR pour les mises à jour mineures et correctives
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
     labels: ["dependencies", "security"]
+    assignees: ["teremuhamblin"]
+    reviewers: ["teremuhamblin"]
     commit-message:
       prefix: "🛡️ security"
+      include: "scope"
