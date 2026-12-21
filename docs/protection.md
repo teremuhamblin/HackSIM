@@ -9,6 +9,8 @@
 
 ---
 
+- 📘 Le guide de l'ANSSI sur l'authentification multifacteur rappelle qu'un mot de passe associé à un code reçu par SMS n'est pas forcément une authentification forte : [ANSSI](https://messervices.cyber.gouv.fr/documents-guides/anssi-guide-authentification_multifacteur_et_mots_de_passe.pdf).
+
 ## 🧭 Sommaire
 
 1. [🥇 Les 6 priorités](#-les-6-priorités)
