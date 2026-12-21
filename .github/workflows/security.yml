@@ -48,7 +48,7 @@ jobs:
         with:
           category: "/language:actions"
 
-  link-check:
+    link-check:
     name: "🔗 Vérification des liens (README et docs)"
     runs-on: ubuntu-latest
     steps:
@@ -56,8 +56,13 @@ jobs:
       - uses: lycheeverse/lychee-action@v2
         with:
           args: >-
-            --no-progress --max-retries 2 --accept 200,201,204,429
+            --config lychee.toml
             --root-dir "${{ github.workspace }}"
-            --exclude "^file://.*/(discussions|issues/new/choose)$"
             "README.md" ".github/**/*.md" "docs/**/*.md"
+          output: lychee/report.md
           fail: true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: lychee-report
+          path: lychee/report.md
