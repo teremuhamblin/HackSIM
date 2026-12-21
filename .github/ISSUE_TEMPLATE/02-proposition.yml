@@ -1,0 +1,79 @@
+name: "✨ Proposition de contenu"
+description: "Proposer une nouvelle section, un guide de protection ou une ressource."
+title: "✨ [IDEA] "
+labels: ["enhancement", "content"]
+assignees: ["teremuhamblin"]
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## 🚀 HACKSIM · Nouvelle idée
+        Le projet accepte les contenus **défensifs** : comprendre, détecter, se protéger. 🛡️
+        ⛔ Exploits, scripts offensifs et procédures d'usurpation sont refusés.
+
+  - type: dropdown
+    id: categorie
+    attributes:
+      label: "🗂️ Catégorie"
+      options:
+        - "🛡️ Guide de protection"
+        - "🚑 Réaction à incident"
+        - "📚 Explication d'une technique (haut niveau)"
+        - "🔬 Analyse / étude de cas publique"
+        - "🌍 Traduction"
+        - "🎨 Visuel / schéma Mermaid"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: technique
+    attributes:
+      label: "🔴 Technique liée"
+      multiple: true
+      options:
+        - "1️⃣ SIM Swapping"
+        - "2️⃣ SIM Cloning"
+        - "3️⃣ Exploitation SS7"
+        - "4️⃣ SIM Toolkit"
+        - "5️⃣ PIN SIM"
+        - "➕ Transverse"
+
+  - type: textarea
+    id: resume
+    attributes:
+      label: "📝 Résumé de la proposition"
+      placeholder: "Un guide pour activer le PIN SIM sur iOS et Android…"
+    validations:
+      required: true
+
+  - type: textarea
+    id: valeur
+    attributes:
+      label: "🎯 Valeur pour le lecteur"
+      description: "En quoi cela aide-t-il à se protéger ?"
+    validations:
+      required: true
+
+  - type: textarea
+    id: sources
+    attributes:
+      label: "🔗 Sources"
+      description: "Liens officiels ou publications de référence."
+
+  - type: dropdown
+    id: contribution
+    attributes:
+      label: "🤝 Voulez-vous rédiger ce contenu ?"
+      options:
+        - "✅ Oui, via une Pull Request"
+        - "🤔 Oui, avec de l'aide"
+        - "❌ Non, simple suggestion"
+
+  - type: checkboxes
+    id: ethique
+    attributes:
+      label: "⚖️ Engagement éthique"
+      options:
+        - label: "Ma proposition est strictement défensive et respecte le CODE_OF_CONDUCT."
+          required: true
