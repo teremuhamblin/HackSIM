@@ -25,7 +25,7 @@ jobs:
     name: "🕵️ Détection de secrets (Gitleaks)"
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - uses: gitleaks/gitleaks-action@v2
@@ -40,6 +40,8 @@ jobs:
       security-events: write
       actions: read
     steps:
+      - uses: actions/checkout@v7
+      - uses: github/codeql-action/init@v3
       - uses: actions/checkout@v4
       - uses: github/codeql-action/init@v4
         with:
@@ -52,7 +54,7 @@ jobs:
     name: "🔗 Vérification des liens (README et docs)"
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: lycheeverse/lychee-action@v2
         with:
           args: >-
