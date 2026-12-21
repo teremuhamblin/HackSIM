@@ -1,0 +1,61 @@
+# ╔══════════════════════════════════════════╗
+# ║  🔐 HACKSIM · SECURITY PIPELINE ⚡       ║
+# ║  Apprendre. Explorer. Sécuriser.         ║
+# ╚══════════════════════════════════════════╝
+name: "🔐 HackSIM Security"
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  schedule:
+    - cron: "0 6 * * 1"   # 🗓️ chaque lundi à 06:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: security-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  secrets-scan:
+    name: "🕵️ Détection de secrets (Gitleaks)"
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  codeql-actions:
+    name: "🧬 CodeQL (workflows GitHub Actions)"
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      security-events: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: github/codeql-action/init@v3
+        with:
+          languages: actions
+      - uses: github/codeql-action/analyze@v3
+        with:
+          category: "/language:actions"
+
+  link-check:
+    name: "🔗 Vérification des liens (README et docs)"
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: lycheeverse/lychee-action@v2
+        with:
+          args: >-
+            --no-progress --max-retries 2 --accept 200,201,204,429
+            "README.md" ".github/**/*.md" "docs/**/*.md"
+          fail: true
