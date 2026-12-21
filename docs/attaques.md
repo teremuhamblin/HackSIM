@@ -87,7 +87,7 @@ flowchart TB
 | 📲 SIM Toolkit | 📲 Applicatif SIM | Variable | 🟡 Moyenne |
 | 🔑 PIN SIM | 🔑 Authentification | Physique ou social | 🟢 Faible : PIN actif |
 
-> 🗳️ Quelle menace vous semble la plus importante ? Débattez dans les [Discussions](../../../discussions).
+> 🗳️ Quelle menace vous semble la plus importante ? Débattez dans les [Discussions](https://github.com/teremuhamblin/HackSIM/discussions).
 
 ---
 
