@@ -1,0 +1,95 @@
+name: "📲 eSIM / opérateur"
+description: "Signaler une information, une protection d'opérateur ou une actualité liée à l'eSIM et au SIM swapping"
+title: "[eSIM] "
+labels: ["esim", "documentation", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## 📲 Contribution eSIM / opérateur
+        Ce formulaire sert à **améliorer la documentation** (contenu défensif et pédagogique uniquement).
+
+        ⚠️ **N'indiquez aucune donnée personnelle** : numéro de ligne, identifiants, captures d'espace client, code RIO ou OTP.
+        🚑 **Vous êtes victime d'un détournement de ligne ?** Contactez d'abord votre opérateur depuis un autre appareil, votre banque, puis consultez [`docs/incident-response.md`](../blob/main/docs/incident-response.md).
+
+  - type: dropdown
+    id: type
+    attributes:
+      label: "Type de contribution"
+      options:
+        - "Protection d'un opérateur (nouvelle ou modifiée)"
+        - "Actualité / alerte officielle"
+        - "Correction d'une information existante"
+        - "Signal d'alerte à ajouter"
+        - "Ressource ou contact officiel"
+        - "Autre"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: operateur
+    attributes:
+      label: "Opérateur concerné"
+      options:
+        - "Orange"
+        - "SFR"
+        - "Bouygues Telecom"
+        - "Free"
+        - "MVNO (précisez dans la description)"
+        - "Non applicable"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: document
+    attributes:
+      label: "Document concerné"
+      options:
+        - "docs/esim.md"
+        - "docs/operateurs.md"
+        - "docs/protection.md"
+        - "docs/incident-response.md"
+        - "docs/glossaire.md"
+        - "docs/ressources-fr.md"
+        - "README.md"
+        - "Autre"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: "Description"
+      description: "Que faut-il ajouter, corriger ou mettre à jour ? Restez factuel."
+      placeholder: "Ex. : l'opérateur X propose désormais un code de sécurité pour toute commande d'eSIM."
+    validations:
+      required: true
+
+  - type: input
+    id: source
+    attributes:
+      label: "Source (URL)"
+      description: "Page officielle de l'opérateur, communiqué des autorités ou article de presse fiable."
+      placeholder: "https://"
+    validations:
+      required: true
+
+  - type: input
+    id: date-source
+    attributes:
+      label: "Date de la source ou de la vérification"
+      placeholder: "JJ/MM/AAAA"
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: validation
+    attributes:
+      label: "Engagements"
+      options:
+        - label: "Ma contribution est **défensive et pédagogique** (aucun exploit ni procédure offensive)."
+          required: true
+        - label: "Je n'ai publié **aucune donnée personnelle** ni information sensible."
+          required: true
+        - label: "J'ai lu le [Code de conduite](../blob/main/.github/CODE_OF_CONDUCT.md) et le [guide de contribution](../blob/main/.github/CONTRIBUTING.md)."
+          required: true
