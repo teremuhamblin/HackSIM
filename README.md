@@ -5,29 +5,20 @@ git add . && git commit -m "🚀 Initial commit"
 gh repo create HackSIM --public --source=. --push
 -->
 
-<!-- Creation du dépôt :
-mkdir HackSIM && cd HackSIM && git init
-# collez le README ci-dessous dans README.md
-git add . && git commit -m "🚀 Initial commit"
-gh repo create HackSIM --public --source=. --push
--->
-
 <div align="center">
 
 # 📡 H A C K S I M 💀
-![Security](https://img.shields.io/github/actions/workflow/status/teremuhamblin/HackSIM/security.yml?style=for-the-badge&label=SECURITY&logo=github&logoColor=black&color=FFD600&labelColor=FF8C00)
 
----
 ### `> SIM SECURITY AWARENESS PROJECT_`
 
 **Comprendre. Détecter. Se protéger.**
 
-![Status](https://img.shields.io/badge/STATUS-ACTIVE-FFD600?style=for-the-badge&logo=statuspage&logoColor=black)
-![Type](https://img.shields.io/badge/TYPE-AWARENESS-FF8C00?style=for-the-badge&logo=databricks&logoColor=black)
-![Focus](https://img.shields.io/badge/FOCUS-MOBILE%20SECURITY-FFC107?style=for-the-badge&logo=android&logoColor=black)
-![License](https://img.shields.io/badge/LICENSE-MIT-FF6F00?style=for-the-badge&logo=opensourceinitiative&logoColor=black)
-![Lang](https://img.shields.io/badge/LANG-FR-F9A825?style=for-the-badge&logo=googletranslate&logoColor=black)
-![PRs](https://img.shields.io/badge/PRs-WELCOME-FFAB00?style=for-the-badge&logo=github&logoColor=black)
+![Status](https://img.shields.io/badge/STATUS-ACTIVE-FF6F00?style=for-the-badge&logo=statuspage&logoColor=green)
+![Type](https://img.shields.io/badge/TYPE-AWARENESS-FF6F00?style=for-the-badge&logo=databricks&logoColor=green)
+![Focus](https://img.shields.io/badge/FOCUS-MOBILE%20SECURITY-FF6F00?style=for-the-badge&logo=android&logoColor=green)
+![License](https://img.shields.io/badge/LICENSE-MIT-FF6F00?style=for-the-badge&logo=opensourceinitiative&logoColor=green)
+![Lang](https://img.shields.io/badge/LANG-FR-FF6F00?style=for-the-badge&logo=googletranslate&logoColor=green)
+![PRs](https://img.shields.io/badge/PRs-WELCOME-FF6F00?style=for-the-badge&logo=github&logoColor=green)
 
 ```text
 ╔══════════════════════════════════════════════════╗
