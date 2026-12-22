@@ -13,12 +13,12 @@ gh repo create HackSIM --public --source=. --push
 
 **Comprendre. Détecter. Se protéger.**
 
-![Status](https://img.shields.io/badge/STATUS-ACTIVE-FF6F00?style=for-the-badge&logo=statuspage&logoColor=green)
-![Type](https://img.shields.io/badge/TYPE-AWARENESS-FF6F00?style=for-the-badge&logo=databricks&logoColor=green)
-![Focus](https://img.shields.io/badge/FOCUS-MOBILE%20SECURITY-FF6F00?style=for-the-badge&logo=android&logoColor=green)
-![License](https://img.shields.io/badge/LICENSE-MIT-FF6F00?style=for-the-badge&logo=opensourceinitiative&logoColor=green)
-![Lang](https://img.shields.io/badge/LANG-FR-FF6F00?style=for-the-badge&logo=googletranslate&logoColor=green)
-![PRs](https://img.shields.io/badge/PRs-WELCOME-FF6F00?style=for-the-badge&logo=github&logoColor=green)
+![Status](https://img.shields.io/badge/STATUS-ACTIVE-FFB300?style=for-the-badge&logo=statuspage&logoColor=red)
+![Type](https://img.shields.io/badge/TYPE-AWARENESS-FFB300?style=for-the-badge&logo=databricks&logoColor=red)
+![Focus](https://img.shields.io/badge/FOCUS-MOBILE%20SECURITY-FFB300?style=for-the-badge&logo=android&logoColor=red)
+![License](https://img.shields.io/badge/LICENSE-MIT-FFB300?style=for-the-badge&logo=opensourceinitiative&logoColor=red)
+![Lang](https://img.shields.io/badge/LANG-FR-FFB300?style=for-the-badge&logo=googletranslate&logoColor=red)
+![PRs](https://img.shields.io/badge/PRs-WELCOME-FFB300?style=for-the-badge&logo=github&logoColor=red)
 
 ```text
 ╔══════════════════════════════════════════════════╗
