@@ -1,117 +1,66 @@
-<div align="center">
+# 🗺️ Roadmap HackSIM
 
-# 🗺️ ROADMAP HACKSIM
+Feuille de route indicative du projet. Les priorités évoluent selon les retours de la communauté et l'actualité des menaces.
 
-![Status](https://img.shields.io/badge/ROADMAP-LIVE-FFD600?style=for-the-badge&logo=target&logoColor=black)
-![Horizon](https://img.shields.io/badge/HORIZON-2027-FF8C00?style=for-the-badge&logoColor=black)
+**Principe directeur :** contenu **défensif, pédagogique et sourcé**, sans exploit ni procédure offensive.
 
-`> Où va le projet._`
+## Vue d'ensemble
 
-</div>
+| Version | Thème | Statut |
+|---------|-------|--------|
+| v1.0.0 | Fondations & documentation initiale | ✅ Publiée |
+| v1.1.0 | eSIM & contexte France | 🚧 En cours |
+| v1.2.0 | Qualité & automatisation | 📅 Prévue |
+| v1.3.0 | Pédagogie & outils pratiques | 💡 Envisagée |
+| v2.0.0 | Projet multilingue & communautaire | 💡 Envisagée |
 
-> 📌 Feuille de route **indicative** : les priorités évoluent selon la communauté et l'actualité cyber. Proposez vos idées via le [formulaire de proposition](../../issues/new/choose).
+## ✅ v1.0.0 : Fondations
 
----
+- [x] README principal, documentation de base (`docs/`)
+- [x] Gouvernance : CONTRIBUTING, CODE_OF_CONDUCT, SECURITY, CODEOWNERS
+- [x] Templates d'issues et de PR
+- [x] Workflow de sécurité, Dependabot, vérification de liens (lychee)
+- [x] Licence MIT
 
-## 🧭 Sommaire
+## 🚧 v1.1.0 : eSIM & contexte France
 
-1. [🎯 Vision](#-vision)
-2. [🧱 Jalons](#-jalons)
-3. [📅 Détail des phases](#-détail-des-phases)
-4. [🧪 Idées explorées](#-idées-explorées)
-5. [⛔ Hors périmètre](#-hors-périmètre)
-6. [📊 Indicateurs](#-indicateurs)
+- [x] README mis à jour (eSIM swapping, signaux d'alerte, structure réelle)
+- [ ] `docs/esim.md` : fonctionnement défensif et signaux d'alerte
+- [ ] `docs/operateurs.md` : protections par opérateur (Orange, SFR, Bouygues, Free, MVNO), sourcées et datées
+- [ ] `docs/glossaire.md` : SIM, eSIM, OTP, TOTP, SS7, RIO
+- [ ] `docs/ressources-fr.md` : cybermalveillance.gouv.fr, AlerteCyberGend, médiation des télécoms
+- [ ] Mise à jour de `docs/attaques.md`, `docs/protection.md` et `docs/incident-response.md`
+- [ ] Sondage communautaire dans GitHub Discussions
+- [ ] Release `v1.1.0` publiée à partir du CHANGELOG
 
----
+**Critères de sortie :** aucun lien mort, aucun contenu offensif, informations chiffrées sourcées et datées.
 
-## 🎯 Vision
+## 📅 v1.2.0 : Qualité & automatisation
 
-Devenir une **référence francophone claire et fiable** pour comprendre, détecter et contrer les attaques liées à la carte SIM, avec un contenu **toujours défensif**.
+- [ ] Release automatisée (release-please ou workflow sur tag `v*`)
+- [ ] Workflow hebdomadaire de vérification des liens, avec ouverture d'issue automatique
+- [ ] `markdownlint` et correcteur orthographique FR (cspell) en CI
+- [ ] Scan de secrets / CodeQL si pertinent
+- [ ] Dependabot étendu à `github-actions`
+- [ ] Template d'issue `04-source-actualite.yml` (URL et date obligatoires)
+- [ ] Image de prévisualisation sociale (1280×640) et topics du dépôt
 
-## 🧱 Jalons
+## 💡 v1.3.0 : Pédagogie & outils pratiques
 
-```mermaid
-gantt
-    title 🗺️ HackSIM · Horizon 2027
-    dateFormat YYYY-MM-DD
-    axisFormat %b
-    section 🟡 Socle
-    v0.1.0 Documentation et gouvernance :done, a1, 2026-12-21, 1d
-    section 🟠 Consolidation
-    v0.2.0 Sources et glossaire         :b1, 2027-01-05, 30d
-    v0.3.0 Guides pas à pas             :b2, after b1, 30d
-    section 🔶 Ouverture
-    v0.4.0 Version anglaise             :c1, after b2, 45d
-    v0.5.0 Fiches et visuels            :c2, after c1, 30d
-    section 🚀 Maturité
-    v1.0.0 Première version stable      :milestone, d1, after c2, 0d
-```
+- [ ] Checklist imprimable (A4 / PDF) : « Mon numéro est-il protégé ? »
+- [ ] Quiz d'auto-évaluation en Markdown (8 questions)
+- [ ] `docs/changelog-menaces.md` : journal daté des alertes officielles
+- [ ] FAQ grand public
+- [ ] Fiches « 1 minute » pour les réseaux sociaux
 
-## 📅 Détail des phases
+## 💡 v2.0.0 : Multilingue & communauté
 
-### 🟡 Phase 0 · Socle · ✅ Livrée (v0.1.0)
+- [ ] Traduction EN (structure `docs/en/`)
+- [ ] Site de documentation (GitHub Pages)
+- [ ] Guide de relecture pour les contributeurs
+- [ ] Programme de mainteneurs et de relecteurs
+- [ ] Extension à d'autres menaces mobiles (smishing, vishing), toujours en mode défensif
 
-- [x] README stylé et sommaire opérationnel
-- [x] Documentation : attaques, protection, réaction à incident
-- [x] Gouvernance : contribution, sécurité, code de conduite, CODEOWNERS
-- [x] Modèles d'issues et de PR
-- [x] Pipeline de sécurité et Dependabot
-- [x] `CHANGELOG.md`, `ROADMAP.md`, `.gitignore`, `.gitattributes`
+## 🙋 Participer
 
-### 🟠 Phase 1 · Consolidation · 🔜 v0.2.0 à v0.3.0
-
-- [ ] 📖 `docs/glossaire.md` : SIM, eSIM, IMSI, ICCID, PUK, OTP, TOTP, FIDO2, SS7
-- [ ] 🔗 `docs/sources.md` : références officielles (ANSSI, CNIL, Cybermalveillance, opérateurs)
-- [ ] 📱 Guides de protection par système (Android, iOS) avec captures
-- [ ] 🏢 Fiches par opérateur : où trouver le code de sécurité et la protection SIM-swap
-- [ ] 🔄 eSIM : risques et bonnes pratiques spécifiques
-- [ ] ❓ `docs/faq.md`
-- [ ] 🏷️ Création des labels et activation des Discussions
-
-### 🔶 Phase 2 · Ouverture · 🔭 v0.4.0 à v0.5.0
-
-- [ ] 🌍 `docs/en/` : version anglaise
-- [ ] 🖼️ Infographies et schémas Mermaid avancés
-- [ ] 🧾 Fiches imprimables : « Réflexes en 5 minutes » et affiche d'urgence
-- [ ] 🧑‍🏫 Quiz de sensibilisation
-- [ ] 🏢 Guide PME : politique de numéros pro, procédure opérateur, MFA d'équipe
-
-### 🚀 Phase 3 · Maturité · 🎯 v1.0.0
-
-- [ ] 📚 Relecture complète par au moins un expert externe
-- [ ] 🔍 Audit de toutes les sources et de tous les liens
-- [ ] 🌐 Site de documentation (GitHub Pages)
-- [ ] 🏁 Première version stable et annonce
-
-## 🧪 Idées explorées
-
-| Idée | Intérêt | Statut |
-|------|---------|--------|
-| 🌐 Site GitHub Pages | Lecture confortable, recherche | 🔍 À étudier |
-| 🤖 Vérification automatique des sources | Qualité durable | 🔍 À étudier |
-| 🗓️ Veille mensuelle d'actualités SIM | Contenu à jour | 💭 Idée |
-| 🎙️ Format audio ou vidéo | Sensibilisation grand public | 💭 Idée |
-| 🧩 Intégration dans des ressources de formation | Diffusion | 💭 Idée |
-
-## ⛔ Hors périmètre
-
-- 💣 Exploits, outils offensifs ou procédures d'usurpation
-- 🪪 Données personnelles ou identifiants réels
-- 🎯 Contenu visant une personne, un opérateur ou un réseau précis
-
-## 📊 Indicateurs
-
-| Indicateur | Objectif |
-|------------|----------|
-| 📚 Documents publiés | 10+ avant la v1.0.0 |
-| 🔗 Liens valides | 100 % (contrôle automatique) |
-| 🛡️ Alertes de sécurité ouvertes | 0 |
-| 🤝 Contributeurs externes | 5+ |
-
----
-
-<div align="center">
-
-🔐 **HackTraining | Apprendre. Explorer. Sécuriser.**
-
-</div>
+Proposez une idée via les [issues](https://github.com/teremuhamblin/HackSIM/issues/new/choose) ou les [Discussions](https://github.com/teremuhamblin/HackSIM/discussions). Voir [`CONTRIBUTING.md`](.github/CONTRIBUTING.md).
