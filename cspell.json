@@ -1,0 +1,13 @@
+{
+  "version": "0.2",
+  "language": "fr,en",
+  "dictionaries": ["fr-fr", "softwareTerms", "companies"],
+  "ignorePaths": ["node_modules", ".git", "LICENSE", "lychee.toml"],
+  "ignoreRegExpList": ["/https?:\\/\\/\\S+/", "/`[^`]*`/"],
+  "words": [
+    "HackSIM", "HackTraining", "eSIM", "SIM", "swapping", "SS7", "OTP", "TOTP", "MFA", "RIO",
+    "passkeys", "passkey", "MVNO", "smishing", "vishing", "AlerteCyberGend", "lychee",
+    "Cybermalveillance", "Dependabot", "CODEOWNERS", "FIDO2", "Mermaid", "STK", "PUK",
+    "Bouygues", "Orange", "SFR", "Free", "Toolkit", "cybersécurité"
+  ]
+}
