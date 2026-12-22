@@ -9,7 +9,7 @@ gh repo create HackSIM --public --source=. --push
 
 # 📡 H A C K S I M 💀
 
-### `> SIM SECURITY AWARENESS PROJECT_`
+### `> SIM SECURITY AWARENESS PROJECT`
 
 **Comprendre. Détecter. Se protéger.**
 
