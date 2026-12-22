@@ -1,85 +1,45 @@
-<div align="center">
+# 📝 Changelog
 
-# 📜 CHANGELOG
+Tous les changements notables de HackSIM sont documentés dans ce fichier.
 
-![Format](https://img.shields.io/badge/FORMAT-KEEP%20A%20CHANGELOG-FFD600?style=for-the-badge&logoColor=black)
-![SemVer](https://img.shields.io/badge/VERSIONING-SEMVER-FF8C00?style=for-the-badge&logoColor=black)
+Format basé sur [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) et versionnement [SemVer](https://semver.org/lang/fr/).
 
-`> Chaque évolution de HackSIM, tracée._`
+## [Unreleased]
 
-</div>
+## [1.1.0] - À dater à la publication
 
----
+> Thème : **eSIM & contexte France**
 
-## 🧭 Sommaire
+### Ajouté
+- Technique d'attaque « eSIM Swapping » (compromission de l'espace client opérateur) dans le README et `docs/attaques.md`.
+- Section « Signaux d'alerte » dans le README : perte de réseau, SMS d'opérateur inattendu, changement de mot de passe de l'espace client.
+- Nouveaux documents : `docs/esim.md`, `docs/operateurs.md`, `docs/glossaire.md`, `docs/ressources-fr.md`.
+- Badge de version et hashtag `#eSIM` dans le README.
+- Option « Compromission de l'espace client opérateur » dans la question communautaire.
+- Étapes « opposition bancaire » et « conservation des preuves » dans le plan d'incident.
+- Règle de contribution : sources et dates obligatoires pour toute information chiffrée ou évolutive.
 
-- [🚧 Non publié](#-non-publié)
-- [🚀 0.1.0 · 2026-12-21](#-010--2026-12-21)
-- [📖 Légende](#-légende)
-- [🔖 Politique de version](#-politique-de-version)
+### Modifié
+- « Les 5 techniques d'attaque » devient « Les techniques d'attaque » (6 techniques listées).
+- Checklist de protection réorganisée : authentification hors SMS et sécurisation de l'espace client passent en priorité.
+- Le code PIN SIM est précisé : il protège contre le vol de la carte, pas contre une SIM/eSIM émise par l'opérateur.
+- Section « Structure » alignée sur l'arborescence réelle (workflows, templates d'issues, CODEOWNERS, `lychee.toml`).
+- Plan d'incident : l'espace client opérateur est sécurisé dès les premiers changements de mots de passe.
+- `ROADMAP.md` mis à jour avec les jalons 1.2.0 et suivants.
 
----
+### Sécurité
+- Rappel : ne jamais communiquer de code RIO ni d'OTP.
 
-## 🚧 Non publié
+## [1.0.0] - 2026-12-22
 
-### ✨ Ajouté
-- 🗺️ `ROADMAP.md` : feuille de route du projet
-- 📜 `CHANGELOG.md` : journal des modifications
-- 🧹 `.gitignore` et `.gitattributes` : hygiène du dépôt et normalisation des fins de ligne
+### Ajouté
+- README principal : introduction, définition, 5 techniques d'attaque (SIM swapping, clonage, SS7, SIM Toolkit, PIN SIM), impacts, protection, réaction, schéma Mermaid.
+- Documentation : `docs/README.md`, `docs/STRUCTURE.md`, `docs/attaques.md`, `docs/protection.md`, `docs/incident-response.md`.
+- Gouvernance : `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `SECURITY.md`, `CODEOWNERS`, `FUNDING.yml`, template de Pull Request.
+- Templates d'issues : correction, proposition, signalement de contenu, `config.yml`.
+- Automatisation : workflow `security.yml`, `dependabot.yml`, vérification de liens `lychee.toml`.
+- Licence MIT, `.gitignore`, `.gitattributes`, `ROADMAP.md`, `CHANGELOG.md`.
 
----
-
-## 🚀 0.1.0 · 2026-12-21
-
-> 🎉 Première version publique : socle documentaire, gouvernance et sécurité.
-
-### ✨ Ajouté
-- 📄 `README.md` : sommaire, 5 techniques, impact, protection, réaction à incident, badges jaune et orange
-- 📚 `docs/` : `README.md`, `structure.md`, `attaques.md`, `protection.md`, `incident-response.md`
-- 🤝 `.github/CONTRIBUTING.md` : contenus acceptés et refusés, processus, conventions
-- 🔐 `.github/SECURITY.md` : signalement privé, délais, divulgation coordonnée
-- 🧬 `.github/CODE_OF_CONDUCT.md` : comportements, éthique cyber, sanctions
-- 👥 `.github/CODEOWNERS` : revue obligatoire par le propriétaire
-- 💛 `.github/FUNDING.yml` : bouton Sponsor
-- 🎫 `.github/ISSUE_TEMPLATE/` : 3 formulaires YAML et un sélecteur
-- 📬 `.github/PULL_REQUEST_TEMPLATE.md` : checklist défensive
-- ⚙️ `.github/workflows/security.yml` : Gitleaks, CodeQL (`actions`), vérification des liens
-- 🤖 `.github/dependabot.yml` : mises à jour hebdomadaires des actions
-- ⚖️ `LICENSE` : MIT
-
-### 🔒 Sécurité
-- 🛡️ Politique de contenu strictement défensive, sans exploit ni procédure offensive
-
----
-
-## 📖 Légende
-
-| Icône | Catégorie | Usage |
-|-------|-----------|-------|
-| ✨ | **Ajouté** | Nouvelle fonctionnalité ou nouveau contenu |
-| 🔄 | **Modifié** | Changement d'un contenu existant |
-| ⚠️ | **Déprécié** | Contenu bientôt retiré |
-| 🗑️ | **Retiré** | Contenu supprimé |
-| 🐛 | **Corrigé** | Correction d'erreur |
-| 🔒 | **Sécurité** | Changement lié à la sécurité |
-
-## 🔖 Politique de version
-
-Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/) adapté à la documentation :
-
-- 🔴 **MAJEUR** (`1.0.0`) : refonte de la structure ou du périmètre
-- 🟠 **MINEUR** (`0.2.0`) : nouveau document ou nouvelle section
-- 🟡 **CORRECTIF** (`0.1.1`) : correction, lien, mise en forme
-
-Le format suit [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
-
-[Non publié]: https://github.com/teremuhamblin/HackSIM/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/teremuhamblin/HackSIM/releases/tag/v0.1.0
-
----
-
-<div align="center">
-
-🔐 **HackTraining | Apprendre. Explorer. Sécuriser.**
-
-</div>
+[Unreleased]: https://github.com/teremuhamblin/HackSIM/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/teremuhamblin/HackSIM/compare/v1.0.0...v1.1.0
+[1.0.0]: https://github.com/teremuhamblin/HackSIM/releases/tag/v1.0.0
